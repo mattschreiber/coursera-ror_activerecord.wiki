@@ -3,3 +3,16 @@
 • Use rails db -e test to access the test database.
 
 • Use rails c test to use the Rails console to interact with the test database.
+
+***
+
+
+** Add Pagination Steps:
+
+Gem - will_paginate
+
+add line to controller .paginate(page: params[:page], per_page: #(ie 10)) 
+
+Example from Books Controller, index action: 
+@books = current_user.books.paginate(page: params[:page], per_page: 10)
+
