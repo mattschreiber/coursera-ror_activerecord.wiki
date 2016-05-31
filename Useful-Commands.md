@@ -20,3 +20,5 @@ add line to controller .paginate(page: params[:page], per_page: #(ie 10))
 Example from Books Controller, index action: 
 @books = current_user.books.paginate(page: params[:page], per_page: 10)
 
+add line to view (below results) <%= will_paginate @books %>
+
