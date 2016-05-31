@@ -1,3 +1,12 @@
+rails g scaffold Name field:type - creates model/view/controller/db migration
+rails g model Model field:type
+rails g controller Controller action1 action2 
+rails g migration
+
+http://guides.rubyonrails.org/command_line.html
+
+***
+
 Run bundle --without production if you can't install production gems locally (i.e. postgres gem)
 
 ***
@@ -21,4 +30,3 @@ Example from Books Controller, index action:
 @books = current_user.books.paginate(page: params[:page], per_page: 10)
 
 add line to view (below results) <%= will_paginate @books %>
-
