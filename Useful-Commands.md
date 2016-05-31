@@ -1,7 +1,12 @@
 rails g scaffold Name field:type - creates model/view/controller/db migration
+
 rails g model Model field:type
+
 rails g controller Controller action1 action2 
+
 rails g migration
+
+rake db:migrate
 
 http://guides.rubyonrails.org/command_line.html
 
